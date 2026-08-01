@@ -1,0 +1,237 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 340px;
+  margin: 0;
+  padding: 12px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  color: #1c2330;
+  background: #f7f8fa;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 16px;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: #6b7484;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid #e3e7ee;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  color: #6b7484;
+}
+
+.field.check {
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  color: #1c2330;
+}
+
+.field input[type="text"],
+.field input[type="number"],
+.field select {
+  padding: 6px 8px;
+  border: 1px solid #d4d9e2;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.field input[type="range"] {
+  width: 100%;
+}
+
+.checks {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.checks label,
+.passphrase-opts .check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.error {
+  padding: 8px 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  background: #fdecec;
+  border: 1px solid #f5c2c2;
+  color: #b42318;
+  font-size: 12px;
+}
+
+.password-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 260px;
+  overflow-y: auto;
+  margin-bottom: 12px;
+}
+
+.pw-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 6px;
+  background: #fff;
+  border: 1px solid #e3e7ee;
+  font-size: 12px;
+}
+
+.pw-row.recommended {
+  border-color: #3478f6;
+  background: #eef3fe;
+}
+
+.pw-text {
+  flex: 1;
+  font-family: ui-monospace, monospace;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pw-row .copy {
+  border: 1px solid #d4d9e2;
+  border-radius: 6px;
+  background: #fff;
+  padding: 4px 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.strength.weak {
+  color: #b42318;
+}
+
+.strength.acceptable {
+  color: #c77700;
+}
+
+.strength.strong {
+  color: #18794e;
+}
+
+.strength.very-strong {
+  color: #1d3a8a;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.btn {
+  padding: 9px 12px;
+  border: 1px solid #d4d9e2;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #eef1f6;
+}
+
+.btn.primary {
+  background: #3478f6;
+  border-color: #3478f6;
+  color: #fff;
+}
+
+.btn.primary:hover {
+  background: #2a66d6;
+}
+
+.copied {
+  font-size: 12px;
+  color: #18794e;
+  font-weight: 600;
+}
+
+.evaluate {
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid #e3e7ee;
+}
+
+.evaluate input {
+  width: 100%;
+  padding: 7px 9px;
+  border: 1px solid #d4d9e2;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.eval-result {
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+.suggestion {
+  margin: 6px 0 0;
+  color: #6b7484;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+a {
+  color: #3478f6;
+  text-decoration: none;
+}
+
+.foot-note {
+  color: #8a93a3;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid #3478f6;
+  outline-offset: 1px;
+}

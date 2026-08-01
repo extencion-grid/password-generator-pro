@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="options.css" />
+    <title>Password Generator Pro — Opciones</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Password Generator Pro</h1>
+      <span class="subtitle">Opciones</span>
+    </header>
+
+    <section class="panel">
+      <h2>Cifrado del historial</h2>
+      <p class="desc">
+        Cifra las contraseñas guardadas con AES-GCM (PBKDF2). La passphrase no se almacena: si la
+        olvidas, el historial es irrecuperable.
+      </p>
+      <label class="check">
+        <input id="encrypt-enabled" type="checkbox" />
+        Cifrar historial
+      </label>
+      <div class="passphrase-row">
+        <input id="encrypt-passphrase" type="password" placeholder="Passphrase" />
+        <button id="btn-apply-encrypt" class="btn primary">Aplicar</button>
+      </div>
+      <div id="crypto-status" class="status"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Historial (últimas 50)</h2>
+      <div class="history-tools">
+        <input id="history-passphrase" type="password" placeholder="Passphrase para descifrar" />
+        <button id="btn-load-history" class="btn">Cargar</button>
+        <button id="btn-clear-history" class="btn danger">Limpiar todo</button>
+      </div>
+      <div id="history-body"></div>
+    </section>
+
+    <footer>
+      <span id="status" class="status"></span>
+    </footer>
+
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

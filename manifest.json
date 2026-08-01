@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Password Generator Pro",
+  "version": "1.0.0",
+  "description": "Generador de contraseñas criptográficamente seguras con evaluación de fortaleza, historial local y cifrado opcional.",
+  "permissions": ["storage", "clipboardWrite"],
+  "background": {
+    "service_worker": "src/background/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "src/popup/popup.html",
+    "default_title": "Password Generator Pro",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_page": "src/options/options.html",
+  "commands": {
+    "abrir-generador": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+G"
+      },
+      "description": "Abrir el generador de contraseñas"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

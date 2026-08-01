@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>Password Generator Pro</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Password Generator Pro</h1>
+    </header>
+
+    <section class="options">
+      <label class="field">
+        <span>Modo</span>
+        <select id="modo">
+          <option value="classic">Clásico</option>
+          <option value="passphrase">Passphrase</option>
+          <option value="pronounceable">Pronunciable</option>
+          <option value="pin">PIN</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>Longitud: <b id="length-value">16</b></span>
+        <input id="length" type="range" min="4" max="64" value="16" />
+      </label>
+
+      <div id="classic-opts" class="checks">
+        <label><input id="use-upper" type="checkbox" checked /> Mayúsculas</label>
+        <label><input id="use-lower" type="checkbox" checked /> Minúsculas</label>
+        <label><input id="use-numbers" type="checkbox" checked /> Números</label>
+        <label><input id="use-symbols" type="checkbox" checked /> Símbolos</label>
+        <label><input id="exclude-ambiguous" type="checkbox" checked /> Excluir ambiguos</label>
+      </div>
+
+      <div id="passphrase-opts" class="passphrase-opts" hidden>
+        <label class="field">
+          <span>Palabras</span>
+          <input id="passphrase-words" type="number" min="3" max="8" value="4" />
+        </label>
+        <label class="field">
+          <span>Separador</span>
+          <input id="passphrase-separator" type="text" value="-" maxlength="2" />
+        </label>
+        <label class="field check"><input id="passphrase-capitalize" type="checkbox" checked /> Capitalizar</label>
+      </div>
+
+      <label class="field">
+        <span>Cantidad (1-10)</span>
+        <input id="count" type="number" min="1" max="10" value="5" />
+      </label>
+    </section>
+
+    <div id="error" class="error" hidden></div>
+
+    <section class="password-list">
+      <div id="password-items"></div>
+    </section>
+
+    <section class="actions">
+      <button id="btn-regenerar" class="btn primary">Regenerar</button>
+      <button id="btn-copiar-mejor" class="btn">Copiar mejor</button>
+      <span id="copied-msg" class="copied" hidden>Copiado</span>
+    </section>
+
+    <section class="evaluate">
+      <h2>Evaluar contraseña existente</h2>
+      <input id="evaluate-input" type="password" placeholder="Pega una contraseña..." />
+      <div id="evaluate-result" class="eval-result"></div>
+    </section>
+
+    <footer>
+      <a id="btn-options" href="#">Opciones</a>
+      <span class="foot-note">100% local y offline</span>
+    </footer>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

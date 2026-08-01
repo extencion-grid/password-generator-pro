@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  color: #1c2330;
+  background: #f7f8fa;
+}
+
+.topbar {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.subtitle {
+  color: #6b7484;
+}
+
+.panel {
+  margin-bottom: 16px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid #e3e7ee;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+.desc {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: #6b7484;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.passphrase-row,
+.history-tools {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+input[type="password"] {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #d4d9e2;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.btn {
+  padding: 8px 12px;
+  border: 1px solid #d4d9e2;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #eef1f6;
+}
+
+.btn.primary {
+  background: #3478f6;
+  border-color: #3478f6;
+  color: #fff;
+}
+
+.btn.primary:hover {
+  background: #2a66d6;
+}
+
+.btn.danger {
+  color: #b42318;
+  border-color: #f5c2c2;
+}
+
+.status {
+  font-size: 12px;
+  color: #6b7484;
+}
+
+#history-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hist-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #f7f8fa;
+  border: 1px solid #e3e7ee;
+  font-size: 12px;
+}
+
+.hist-pw {
+  flex: 1;
+  font-family: ui-monospace, monospace;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hist-meta {
+  color: #6b7484;
+  white-space: nowrap;
+}
+
+.hist-row .btn.small {
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.empty {
+  color: #8a93a3;
+  font-size: 13px;
+}
+
+footer {
+  padding-top: 4px;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #3478f6;
+  outline-offset: 1px;
+}

@@ -1,0 +1,11 @@
+{
+  "name": "password-generator-pro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Generador de contraseñas criptográficamente seguras con evaluación de fortaleza, historial local y cifrado opcional.",
+  "scripts": {
+    "lint": "eslint src",
+    "build": "node ../tools/check-project.mjs ."
+  }
+}
